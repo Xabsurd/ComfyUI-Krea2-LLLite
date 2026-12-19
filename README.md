@@ -4,7 +4,7 @@ Independent RGB **Tile ControlNet (LLLite)** inference nodes for **Krea 2** in C
 
 Adapts the MOSS-LLLite / Anima LLLite independent RGB control design to Krea 2 (`SingleStreamDiT`). Control is injected directly on image-token inputs to Q/K/V projections while keeping text projections, attention gates, grouped KV heads, normalization, RoPE, and your existing LoRAs intact. Setting `strength = 0` bypasses the controller completely with zero overhead.
 
-> 📦 **Download Model Weights (`krea2-tile-lllite-r64-v1`):** [Civitai — Krea2 Tile Control v1.0](https://civitai.com/models/3081741/krea2-tile-control?modelVersionId=3514236) *(Early Access to help cover GPU training costs; will be mirrored free on Hugging Face right after)*
+> 📦 **Download Model Weights (`krea2-tile-lllite-r64-v1`):** [Hugging Face — Krea 2 Tile ControlNet v1.0](https://huggingface.co/Xabsurd/krea2-tile-lllite-r64-v1) *(Free for non-commercial use)*
 >
 > ☕ **Support GPU costs & open-source development:** [https://ko-fi.com/xabsurd](https://ko-fi.com/xabsurd)
 
@@ -25,7 +25,7 @@ Restart ComfyUI and refresh your browser.
 
 ## Quick Start
 
-1. Download **`krea2-tile-lllite-r64-v1.safetensors`** from [Civitai](https://civitai.com/models/3081741/krea2-tile-control?modelVersionId=3514236) and place it in:
+1. Download **`krea2-tile-lllite-r64-v1.safetensors`** from [Hugging Face](https://huggingface.co/Xabsurd/krea2-tile-lllite-r64-v1/resolve/main/krea2-tile-lllite-r64-v1.safetensors) and place it in:
    ```text
    ComfyUI/models/model_patches/
    ```
@@ -54,4 +54,4 @@ python -m unittest discover -s custom_nodes/ComfyUI-Krea2-LLLite/tests -v
 
 ## License
 
-GNU General Public License v3.0 (see `LICENSE` and `NOTICE`). Model weights are distributed under separate terms.
+GNU General Public License v3.0 (see `LICENSE` and `NOTICE`). The model weights are released for non-commercial use under the separate terms in the [Hugging Face model card](https://huggingface.co/Xabsurd/krea2-tile-lllite-r64-v1#license-and-commercial-training).
